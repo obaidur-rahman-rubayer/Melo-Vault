@@ -59,7 +59,7 @@ fun MeloVaultLogo(
             contentAlignment = Alignment.Center
         ) {
             Image(
-                painter = painterResource(id = R.drawable.melovault_icon_1787308965931),
+                painter = painterResource(id = R.drawable.melovault_launcher_icon_1787319411877),
                 contentDescription = "MeloVault Logo",
                 modifier = Modifier
                     .fillMaxSize()
